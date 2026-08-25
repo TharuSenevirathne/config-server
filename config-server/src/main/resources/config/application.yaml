@@ -1,0 +1,7 @@
+message: "Hello from Config Server - Ticket Helpdesk System"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
