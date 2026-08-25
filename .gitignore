@@ -31,3 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+.idea/
+.mvn/
+!.mvn/wrapper/maven-wrapper.jar
+.env
+*.log
+.DS_Store
