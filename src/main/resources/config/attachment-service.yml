@@ -1,0 +1,18 @@
+server:
+  port: 8083
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/attachment-service
+
+gcs:
+  bucket-name: ${GCS_BUCKET_NAME:eca-final-attachment-files}
+  project-id: ${GCP_PROJECT_ID:eca-attachment-service}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
