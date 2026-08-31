@@ -9,8 +9,8 @@ spring:
   data:
     mongodb:
       host: localhost
-      port: 13500
+      port: 27017
       database: eca
       username: root
-      password: mongodb
+      password: 1234
       authentication-database: admin

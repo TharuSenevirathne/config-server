@@ -12,9 +12,9 @@ spring:
       enabled: true
 
   datasource:
-    url: jdbc:postgresql://localhost:12500/eca?createDatabaseIfNotExist=true
+    url: jdbc:postgresql://localhost:5432/eca?createDatabaseIfNotExist=true
     username: postgres
-    password: psql
+    password: 1234
     driver-class-name: org.postgresql.Driver
 
   jpa:
